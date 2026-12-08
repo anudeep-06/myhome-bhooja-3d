@@ -1264,3 +1264,130 @@ a:focus-visible {
   }
 }
 
+
+/* FINAL MOBILE RESPONSIVENESS FIX */
+
+@media (max-width: 800px) {
+
+  .plan-layout,
+  .floor-layout,
+  .explorer,
+  .luxury-hero,
+  .booking-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 100%;
+  }
+
+  .plan-layout > *,
+  .floor-layout > *,
+  .explorer > *,
+  .luxury-hero > *,
+  .booking-grid > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .plan-drawing,
+  .plan-information,
+  .plan-scroll,
+  .floor-blueprint,
+  .apartment-detail,
+  .booking-section {
+    min-width: 0;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .plan-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    touch-action: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  .architectural-plan {
+    width: 100%;
+    min-width: 550px;
+    max-width: none;
+    height: auto;
+  }
+
+  .plan-stat {
+    grid-template-columns: 22px minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  .book-button,
+  .submit-booking {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 15px 12px;
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .book-button svg {
+    flex-shrink: 0;
+  }
+
+  .blueprint-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .booking-grid input,
+  .booking-grid textarea,
+  .booking-grid label {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .room-tabs {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
+}
+
+@media (max-width: 450px) {
+
+  .plan-drawing,
+  .plan-information,
+  .booking-section {
+    padding: 16px;
+  }
+
+  .plan-information h3 {
+    font-size: 28px;
+  }
+
+  .plan-stat strong {
+    font-size: 13px;
+  }
+
+  .plan-stat span {
+    font-size: 11px;
+  }
+
+  .blueprint-grid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(42px, 0.42fr)
+      minmax(0, 1fr);
+  }
+
+  .apartment-tile {
+    min-width: 0;
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+
+  .building-core {
+    min-width: 0;
+    padding: 8px 2px;
+  }
+
+}
+
