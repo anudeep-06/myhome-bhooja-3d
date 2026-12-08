@@ -94,7 +94,7 @@ Frontend: http://localhost:3000
 
 Create a .env file using .env.example as a template.
 
-    bun run index.ts
+    bun run local.ts
 
 Backend: http://localhost:4000
 
@@ -206,7 +206,7 @@ Images are representative and do not depict verified My Home Bhooja properties.
 
 Frontend: Vercel.
 
-Backend: Bun-compatible cloud hosting with outbound SMTP support.
+Backend: Vercel using Bun 1.x and Elysia.
 
 Configure all required backend environment variables securely.
 
@@ -232,7 +232,7 @@ Verify the health endpoint and SMTP email delivery after deployment.
 - Rate limits reset when the backend restarts.
 - Viewing requests are enquiries, not confirmed reservations.
 - Automatic visitor confirmation emails are not implemented.
-- Production SMTP connectivity requires deployment verification.
+- Rate limits are instance-local in the serverless deployment.
 
 ## AI Assistance
 
@@ -243,3 +243,21 @@ AI tools were used for development, debugging, design and documentation as permi
 Anudeep Reddy
 
 Developed for the Olentra Technologies internship assignment.
+
+
+## Live Deployment
+
+- Website: https://myhome-bhooja-3d-kx2r.vercel.app
+- Backend: https://myhome-bhooja-3d.vercel.app
+- Health Check: https://myhome-bhooja-3d.vercel.app/health
+
+## Production Verification
+
+- Frontend deployed successfully on Vercel.
+- Backend deployed successfully using Bun 1.x.
+- Production health endpoint verified.
+- Live SMTP acceptance verified.
+- Frontend-to-backend booking submission verified.
+- CORS configured for the production frontend.
+- SMTP credentials excluded from the repository.
+
