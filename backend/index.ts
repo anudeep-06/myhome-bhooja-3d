@@ -2,7 +2,7 @@ import { Elysia, t } from "elysia";
 import { cors } from "@elysiajs/cors";
 import nodemailer from "nodemailer";
 
-const port = Number(process.env.PORT || 4000);
+
 
 const frontendUrl =
   process.env.FRONTEND_URL || "http://localhost:3000";
@@ -241,12 +241,7 @@ const app = new Elysia({
     })
   })
 })
+;
 
-.listen({
-  port,
-  hostname: "0.0.0.0"
-});
+export default app;
 
-console.log(
-  `My Home Bhooja Demo API running on port ${port}`
-);
